@@ -1,4 +1,4 @@
-# 🔍 RepoLens — AI codebase onboarding & PR reviewer
+#  RepoLens — AI codebase onboarding & PR reviewer
 
 RepoLens connects to a GitHub repository with OAuth, indexes the code into a vector database, and then:
 

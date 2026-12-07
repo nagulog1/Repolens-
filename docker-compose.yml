@@ -1,0 +1,10 @@
+# Local MongoDB with Atlas Search + Vector Search support (same $vectorSearch API as Atlas cloud).
+services:
+  mongo:
+    image: mongodb/mongodb-atlas-local:8.0
+    ports:
+      - "27017:27017"
+    volumes:
+      - repolens-mongo:/data/db
+volumes:
+  repolens-mongo:
